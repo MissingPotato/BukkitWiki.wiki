@@ -21,6 +21,8 @@ for ( Block block : SelectAroundPlayer(myPlayer, 2) {
 
 ## Code
 
+#### X,Y,Z Selector
+
 ```Java
 package net.serverloop.ChunkByteCore.diverse;
 
@@ -76,5 +78,39 @@ public class SpatialManipulation {
         return list;
     }
 
+}
+```
+
+#### X, Z Selector
+```java
+public static List<Block> GetBlocksXZ(Location loc, int size, boolean debug) {
+    // Get start location
+    Location start = loc.subtract(new Vector(size, 0, size));
+    Location iterator = start.clone();
+    List<Block> list = new ArrayList<Block>();
+    int loopsize = size * 2 + 1;
+    if ( debug ) {
+        Bukkit.broadcastMessage("Size: " + size);
+        Bukkit.broadcastMessage("LoopSize: " + loopsize);
+    }
+
+    // Iterate through all the blocks in a cubic region of size
+    for ( int x = 0; x < loopsize; x++ ) {
+        iterator.setX(start.getX() + x);
+        for ( int z = 0; z < loopsize; z++ ) {
+        if ( debug )
+            Bukkit.broadcastMessage("X:" + x + "\nZ: " + z);
+        iterator.setZ(start.getZ() + z);
+        Block selected = loc.getWorld().getBlockAt(iterator); // Get the block at location
+            list.add(selected); // Add the block to the list
+            if ( debug )
+                Bukkit.broadcastMessage("Selected: " + selected);
+            iterator.setZ(start.getZ()); // Reset the iterator's Z coordinate
+        }
+        iterator.setY(start.getY()); // Reset the iterator's Y coordinate
+    }
+
+    // Return the list
+    return list;
 }
 ```
