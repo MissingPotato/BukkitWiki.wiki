@@ -14,7 +14,7 @@ Hello and welcome to a wiki made by a regular user for regular users, I will try
 
   
 
-2. [Creating A Plugin]()
+2. [Creating A Plugin]()  
     a) [Set-up](https://blank)  
     b) [Commands](https://blank)  
     c) [Events](https://blank)  
@@ -23,5 +23,5 @@ Hello and welcome to a wiki made by a regular user for regular users, I will try
 
 ***
 
-[Guides | API | Resources | CODE]
-* [Player Heads](https://github.com/MissingPotato/BukkitWiki/wiki/Player-Heads)
+[Guides | API | Resources | CODE]  
+* [Player Heads](https://github.com/MissingPotato/BukkitWiki/wiki/Player-Heads)  
