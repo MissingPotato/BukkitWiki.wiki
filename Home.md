@@ -5,7 +5,7 @@ Hello and welcome to a wiki made by a regular user for regular users, I will try
 
 ## Contents
 1. [Setting Up](https://github.com/MissingPotato/BukkitWiki/wiki/Setting-Up)
-    a) [Bukkit, Spigot, Paper]()
+    a) [Bukkit, Spigot, Paper]()\n
     b) [File Setup]()
     c) [Domains, Ip, Networking]()
     d) [Permissions]
