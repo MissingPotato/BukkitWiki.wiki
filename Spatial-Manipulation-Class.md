@@ -17,7 +17,7 @@ Then you can loop through all the blocks using a simple for-each
 for ( Block block : SelectAroundPlayer(myPlayer, 2) {
     Bukkit.getServer().broadcastMessage(block.getLocation().toString());
 }
-
+```
 
 ## Code
 
