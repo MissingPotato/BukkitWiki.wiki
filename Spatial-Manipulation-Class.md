@@ -4,7 +4,7 @@ It will be updated with time.
   
 
 ## Use cases
-Selecting a 1 block radius around a player
+Selecting a block radius around a player
 ```java
 
 public static List<Block> SelectAroundPlayer( Player _p, int _amount) {
