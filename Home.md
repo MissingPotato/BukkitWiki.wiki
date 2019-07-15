@@ -6,26 +6,20 @@ Hello and welcome to a wiki made by a regular user for regular users, I will try
 ***
 
 ## Contents
-1. [Setting Up](https://github.com/MissingPotato/BukkitWiki/wiki/Setting-Up)
+1. [Setting Up](https://github.com/MissingPotato/BukkitWiki/wiki/Setting-Up)  
+    a) [Bukkit, Spigot, Paper](https://blank)  
+    b) [File Setup](https://blank)  
+    c) [Domains, Ip, Networking](https://blank)  
+    d) [Permissions](https://blank)  
 
-    a) [Bukkit, Spigot, Paper](https://blank)
-
-    ~b) [File Setup](https://blank)
-
-    c) [Domains, Ip, Networking](https://blank)
-
-    d) [Permissions](https://blank)~
-
- 
+  
 
 2. [Creating A Plugin]()
-    a) [Set-up](https://blank)
+    a) [Set-up](https://blank)  
+    b) [Commands](https://blank)  
+    c) [Events](https://blank)  
 
-    b) [Commands](https://blank)
- 
-    c) [Events](https://blank)
- 
- 
+  
 
 ***
 
