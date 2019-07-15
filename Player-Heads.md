@@ -23,22 +23,31 @@ Getting an individual player's head is super easy, it uses the same logic as ite
 This one is a bit harder since they kind of removed the feature a couple versions ago ( from spigot ) now we have to manipulate "raw" minecraft libraries and not spigot ones
 ```java
     public static ItemStack createSkull(String texture) {
+        // Initializing our head's ItemStack
         ItemStack head = new ItemStack(Material.PLAYER_HEAD, 1);
+        // If we haven't specified a texture ( for some reason ) just return an empty head
         if ( texture.isEmpty() ) return head;
 
+        // Get the head's meta by casting Head's meta to a SkullMeta
         SkullMeta meta = (SkullMeta) head.getItemMeta();
+        // Generate a GameProfile with a random UUID
         GameProfile profile = new GameProfile(UUID.randomUUID(), null);
 
+        // Get the profile's proprieties
         profile.getProperties().put("textures", new Property("textures", texture));
 
+        // We have to surround by try/catch
         try {
+            // We do a little bit of trickery over here.
             Field profileField = meta.getClass().getDeclaredField("profile");
             profileField.setAccessible(true);
             profileField.set(meta, profile);
         } catch (Exception ex ) {
+            // The worst case scenario, just put an error in the console
             Bukkit.getLogger().severe(ex.toString());
         }
 
+        // We apply the meta to the head
         head.setItemMeta(meta);
         return head;
     }
