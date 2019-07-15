@@ -3,16 +3,18 @@
 ## Getting Started
 Hello and welcome to a wiki made by a regular user for regular users, I will try and explain as much as I can and be as explicit as possible to help you out. If you're looking for something that is missing head on over to [issues](https://github.com/MissingPotato/BukkitWiki/issues) and ask-away, I will then take care of it and place it in the wiki!
 
+***
+
 ## Contents
 1. [Setting Up](https://github.com/MissingPotato/BukkitWiki/wiki/Setting-Up)
 
     a) [Bukkit, Spigot, Paper](https://blank)
 
-    b) [File Setup](https://blank)
+    ~b) [File Setup](https://blank)
 
     c) [Domains, Ip, Networking](https://blank)
 
-    d) [Permissions](https://blank)
+    d) [Permissions](https://blank)~
 
  
 
@@ -24,6 +26,8 @@ Hello and welcome to a wiki made by a regular user for regular users, I will try
     c) [Events](https://blank)
  
  
+
+***
 
 [Guides | API | Resources | CODE]
 * [Player Heads](https://github.com/MissingPotato/BukkitWiki/wiki/Player-Heads)
