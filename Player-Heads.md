@@ -6,7 +6,7 @@ Player heads have changed a lot since the date they were added on, this page is 
 ## Getting a player's head
 Getting an individual player's head is super easy, it uses the same logic as itemMeta:
 `java
-public static ItemStack getPlayerHead(String uuid) {
+    public static ItemStack getPlayerHead(String uuid) {
         ItemStack head = new ItemStack(Material.PLAYER_HEAD, 1); // Generate the initial ItemStack
         SkullMeta meta = (SkullMeta) head.getItemMeta(); // Notice how this has to be cast to a SkullMeta object
 
@@ -22,7 +22,7 @@ public static ItemStack getPlayerHead(String uuid) {
 ## Getting a player head with a custome texture
 This one is a bit harder since they kind of removed the feature a couple versions ago ( from spigot ) now we have to manipulate "raw" minecraft libraries and not spigot ones
 `java
-public static ItemStack createSkull(String texture) {
+    public static ItemStack createSkull(String texture) {
         ItemStack head = new ItemStack(Material.PLAYER_HEAD, 1);
         if ( texture.isEmpty() ) return head;
 
