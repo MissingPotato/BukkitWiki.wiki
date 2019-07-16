@@ -30,4 +30,7 @@
     }
 ```
 
+Result:
+Not how the score's value is on the right side counting down.
 
+![](https://github.com/MissingPotato/BukkitWiki/blob/master/image.png?raw=true)
