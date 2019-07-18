@@ -12,6 +12,7 @@ File extensions are a way for your system to see what kind of a file, a file is.
 This is defined by a `.EXTENSION` at the end of your file e.g. `build-tools.jar`, defining what kind of file it is.  
 These files can be opened with different programs, but usually your system will pre-define a program to run them with.  
 Windows by default hides your file extensions, to show them use this small guide.
+![](https://github.com/MissingPotato/BukkitWiki/blob/master/HideExtensions%20Guide.png?raw=true)
 
 
 ## Where to download from?
