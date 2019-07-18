@@ -13,3 +13,7 @@ If you do not know how to create this file and manage it please [reference the s
 
 #### eula.txt
 The `eula.txt` should have 1 line in it `eula=true`, and then you can run the server. If you already ran the server you should edit it and change `eula=false` to `eula=true`
+
+## Starting/Connecting
+Double-click `run.bat`, it should start loading.  
+To connect to your server, either use `localhost` as the ip, or you can use your [network's local ip](https://), if you want your friends to join you will have to [Port Forward](https://)
