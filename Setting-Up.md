@@ -3,8 +3,8 @@
 1. Download the spigot [BuildTools](https://www.spigotmc.org/wiki/buildtools/)
 2. Place the `build-tools.jar` file inside of a more **permanent** location
 3. There are 2 methods of running the java command, open up a terminal or use the `.bat` file
-    a. [Using the terminal](https://)
-    b. [Creating a .bat file](https://)
+    a. [Using the terminal](https://)  
+    b. [Creating a .bat file](https://)  
 4. Once the buildtools has extracted, the `spigot.jar` can be copied to a server folder, or can be used in conjunction with an IDE for plugin developement.
 
 ## What are file extensions
