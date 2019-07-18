@@ -16,12 +16,12 @@ The ports route data, you can imagine your address as an airport, and your netwo
 We will tell the router "the port 25565 refers to this computer" and when someone uses your public ip address they will get routed to your computer, thus connecting to the server.
 
 #### What is my local ip? What about my routers?
-#1. Open up your terminal using `CTRL + R` then typing `powershell`.  
-#2. Type `ipconfig`  
-#3. Look for where you are connected ( Requires a little bit of intuiton ), in my case it's ethernet, in yours it might be wifi.  
-  a. A good way to find out what network works, copy the "default gateway" ip address, and paste it in your browser if your router will pop-up, it's the correct address.
+1. Open up your terminal using `CTRL + R` then typing `powershell`.  
+2. Type `ipconfig`  
+3. Look for where you are connected ( Requires a little bit of intuiton ), in my case it's ethernet, in yours it might be wifi.  
+    a. A good way to find out what network works, copy the "default gateway" ip address, and paste it in your browser if your router will pop-up, it's the correct address.
 #4. Your default-gateway is your router's ip address, copy that somewhere and write it somewhere, usually it is `192.168.0.1`
-#5. Your ip address is your IPv4 address, in my case `192.168.0.105`
+5. Your ip address is your IPv4 address, in my case `192.168.0.105`
 ![](https://github.com/MissingPotato/BukkitWiki/blob/master/powershell_ehsTxekHpb.png?raw=true)
 
 #### PortForwarding
