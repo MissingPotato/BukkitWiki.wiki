@@ -34,3 +34,9 @@ Protocol: TCP or UDP ( if you can only choose one, pick TCP )
 Status: Enabled ( ofc )
 ```
 
+
+## My public ip changes
+Your ISP has something called dynamic ip addresses ( what you have ), and paid static ip addresses, generally static ip addresses are more expensive for this exact reason, but there are services out there that are free that will help you get a static ip address, [no-ip](https://www.noip.com/) is a great service for people that want a quick free domain that will always bind to their server.  
+  
+  
+A more commercial option would be [buying a domain](https://namecheap.com) and buying a host, or you could put a computer on your network that will be a dedicated server, but that would require linux knowledge.
