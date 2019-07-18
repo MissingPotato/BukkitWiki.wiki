@@ -8,7 +8,7 @@ In your CMD you will be able to notice the path to where you are:
 To navigate to a location you want to use `cd` (Change Directory), in this case to navigate to my desktop which is in `D:\Desktop\` I will have to change drives, and also move to the folder.   
 To switch drives you run `DRIVER-LETTER:` in this case `D:`    
 To switch to the `Desktop` folder which is inside of `D:` I will use `cd Desktop`, the terminal supports tab auto-completion.  
-!()[https://github.com/MissingPotato/BukkitWiki/blob/master/powershell_0sTZarVrY8.png?raw=true]
+![](https://github.com/MissingPotato/BukkitWiki/blob/master/powershell_0sTZarVrY8.png?raw=true)
   
 Side Notes:   
 Using `.\` references the current directory you are in, thus the `.\Desktop\` is the same as `Desktop`  
