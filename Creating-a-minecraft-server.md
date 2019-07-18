@@ -16,4 +16,4 @@ The `eula.txt` should have 1 line in it `eula=true`, and then you can run the se
 
 ## Starting/Connecting
 Double-click `run.bat`, it should start loading.  
-To connect to your server, either use `localhost` as the ip, or you can use your [network's local ip](https://), if you want your friends to join you will have to [Port Forward](https://)
+To connect to your server, either use `localhost` as the ip, or you can use your [network's local ip](https://), if you want your friends to join you will have to [Port Forward](https://github.com/MissingPotato/BukkitWiki/wiki/Network-101)
