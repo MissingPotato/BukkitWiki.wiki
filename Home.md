@@ -23,4 +23,4 @@ Hello and welcome to a wiki made by a regular user for regular users, I will try
 
 [Guides | API | Resources | CODE]  
 * [Player Heads](https://github.com/MissingPotato/BukkitWiki/wiki/Player-Heads)  
-* [ScoreBoards](https://github.com/MissingPotato/BukkitWiki/wiki/Player-Heads)  
+* [ScoreBoards](https://github.com/MissingPotato/BukkitWiki/wiki/Scoreboards)  
