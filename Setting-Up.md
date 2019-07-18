@@ -5,7 +5,8 @@
 3. There are 2 methods of running the java command, open up a terminal or use the `.bat` file  
     a. [Using the terminal](https://github.com/MissingPotato/BukkitWiki/wiki/Terminal-Guide) **RECOMMENDED**  
     b. [Creating a .bat file](https://)  
-4. Once the buildtools has extracted, the `spigot.jar` can be copied to a server folder, or can be used in conjunction with an IDE for plugin developement.
+4. If you have created a `.bat` file paste in the code as need be from the [BuildTools](https://www.spigotmc.org/wiki/buildtools/), if you are using the terminal, just paste in the terminal.  
+5. Once the buildtools has extracted, the `spigot.jar` can be copied to a server folder, or can be used in conjunction with an IDE for plugin developement.
 
 ## What are file extensions
 File extensions are a way for your system to see what kind of a file, a file is.  
