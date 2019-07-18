@@ -5,9 +5,9 @@ Hello and welcome to a wiki made by a regular user for regular users, I will try
 ## Getting Started
 
 1. [Setting Up](https://github.com/MissingPotato/BukkitWiki/wiki/Setting-Up)  
-    [a) Bukkit, Spigot, Paper](https://blank)  
-    [b) File Setup](https://blank)  
-    [c) Domains, Ip, Networking](https://blank)  
+    [a) Bukkit, Spigot, Paper](https://github.com/MissingPotato/BukkitWiki/wiki/Setting-Up)  
+    [b) File Setup](https://github.com/MissingPotato/BukkitWiki/wiki/Setting-Up)  
+    [c) Domains, Ip, Networking](https://github.com/MissingPotato/BukkitWiki/wiki/Network-101)  
     [d) Permissions](https://blank)  
 
   
