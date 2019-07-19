@@ -20,4 +20,6 @@ Windows by default hides your file extensions, to show them use this small guide
 
 
 ## Where to download from?
-The download link is available over at [Spigot Site's BuildTools](https://www.spigotmc.org/wiki/buildtools/#windows) under the windows category, or you can use [this direct link](https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar) if you're having trouble.
+The download link is available over at [Spigot Site's BuildTools](https://www.spigotmc.org/wiki/buildtools/#windows) under the windows category, or you can use [this direct link](https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar) if you're having trouble. 
+
+# **Try and keep away from websites that have ads and advertise "CraftBukkit/Spigot" downloads. Use the build-tools.**
