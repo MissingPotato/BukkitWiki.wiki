@@ -24,3 +24,4 @@ Or using this much simpler method 👍
 The download link is available over at [Spigot Site's BuildTools](https://www.spigotmc.org/wiki/buildtools/#windows) under the windows category, or you can use [this direct link](https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar) if you're having trouble. 
 
 # **Try and keep away from websites that have ads and advertise "CraftBukkit/Spigot" downloads. Use the build-tools.**
+There are some [Exceptions](https://getbukkit.org) that can be trusted.
