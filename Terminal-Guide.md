@@ -21,7 +21,7 @@ Running commands is simple, for example to open up your explorer you can use `ex
 This is most likely why you are here, to run the build-tools command, just like the example from above we run a command with some parameters, in this case the `java` command, which will require a `.jar` to execute, in our case the `build-tools.jar`.  
 Let's get to actually running it, the java command has many arguments and it uses these in a specific way `-parameter value`, so in our case it would be:  
 ```bat
-java -jar .\BuildTools.jar\ --rev 1.14.3
+java -jar .\BuildTools.jar\ --rev 1.14.4
 ```
 Now the build tools should be running and extracting.
 
