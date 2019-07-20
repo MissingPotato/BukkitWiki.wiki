@@ -17,7 +17,8 @@ This is defined by a `.EXTENSION` at the end of your file e.g. `BuildTools.jar`,
 These files can be opened with different programs, but usually your system will pre-define a program to run them with.  
 Windows by default hides your file extensions, to show them use this small guide.
 ![](https://github.com/MissingPotato/BukkitWiki/blob/master/HideExtensions%20Guide.png?raw=true)
-
+Or using this much simpler method 👍 
+![](https://github.com/MissingPotato/BukkitWiki/blob/master/chrome_QK7bd06qSX.png?raw=true)
 
 ## Where to download from?
 The download link is available over at [Spigot Site's BuildTools](https://www.spigotmc.org/wiki/buildtools/#windows) under the windows category, or you can use [this direct link](https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar) if you're having trouble. 
