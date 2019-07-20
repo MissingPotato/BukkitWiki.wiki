@@ -17,11 +17,15 @@
 
 
 # Developement	
- [Interfaces](Interfaces)	
+ [Getting Started]()	
 
- [XML specification](XML-specification)	
+ [Setup Enviroment]()	
 
- [Test_create tool](Test_create-tool)	
+ [Organising]()	
+
+ [Commands]()	
+
+ [Events]()	
 
 # Code Snippets	
  [Player Heads](Player-Heads)	
