@@ -9,7 +9,7 @@ The contents of your server's folder should be: [ ServerJar.jar, run.bat, eula.t
 The server.jar can be either spigot, craftbukkit, bungee or papermc. To use build-tools ( recommended ), [go read the setup guide](https://github.com/MissingPotato/BukkitWiki/wiki/Setting-Up).  
 
 #### run.bat
-If you do not know how to create this file and manage it please [reference the setup guide](https://github.com/MissingPotato/BukkitWiki/wiki/Setting-Up)
+If you do not know how to create this file and manage it please [reference the setup guide](https://github.com/MissingPotato/BukkitWiki/wiki/Creating-BAT-files)
 
 #### eula.txt
 The `eula.txt` should have 1 line in it `eula=true`, and then you can run the server. If you already ran the server you should edit it and change `eula=false` to `eula=true`
