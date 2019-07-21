@@ -7,7 +7,8 @@ Hold all the information about an item, name, localized name, enchantments, dura
 ## Creating Items
 To create an ItemStack with an amount of 32 of diamonds, we will have to run the code bellow  
 ```java
-ItemStack diamond = new ItemStack( Material.DIAMOND, 32 ); // The amount is optional, if you don't set it it will default to 1
+// The amount is optional, if you don't set it it will default to 1
+ItemStack diamond = new ItemStack( Material.DIAMOND, 32 ); 
 ```  
 
 ## Customization
