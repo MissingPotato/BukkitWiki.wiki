@@ -1,3 +1,14 @@
+## Notes
+You can play any of the sounds/particles on a specific player so that you don't bother other players ( maybe you have an item with a cool-down and want to give some visual/sound queues to the player), just replace the World with the Player object  
+Example:
+  
+```java
+Player p = Bukkit.getPlayer("JustKato");
+p.spawnParticle(Particle.SPELL_WITCH, p.getLocation(), 20, 0.3, 0.2, 0.3);
+```
+
+  
+  
 ## Sounds
 Play sound has 4 parameters baked into it  
   
