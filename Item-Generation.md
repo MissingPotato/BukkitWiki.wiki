@@ -19,7 +19,7 @@ public static ItemStack GenerateCoolSword() {
     ItemStack sword = new ItemStack( Material.DIAMOND_SWORD, 1 ); // creating the sword stack
     ItemMeta meta = sword.getItemMeta(); // This will copy/clone the pre-generated item meta from the sword
     meta.setDisplayName(ChatColor.GREEN + "Cool sword"); // Creating the custom name
-    meta.addEnchantment(Enchantment.DAMAGE_ALL, 5); // Adding sharpness 5
+    meta.addEnchantment(Enchantment.DAMAGE_ALL, 5, false); // Adding sharpness 5
     List<String> lore = new ArrayList<String>(); // Initializing the lore variable
     lore.add("Some lore"); // adding a line to the lore
     meta.setLore(lore); // setting the lore
@@ -29,9 +29,25 @@ public static ItemStack GenerateCoolSword() {
 }
 ```
 
-
-
-
-
-
-
+## Faking the enchantment glow
+Making an item have the enchantment glow but with no real actual enchantments it's quite easy, the only down-side that you will have work around for this is, if you want people to be able to enchant said item, if so you will have to handle some enchantment events and fix the item.  
+  
+Firstly I will wrap this all around an example function that will work on any item and will make it glow without any enchantments, look line-by-line and read the comments to get what's happening :)
+```java
+public static ItemStack FakeGlowItem(Itemstack input) {
+    ItemStack newItem = input;
+    ItemMeta meta = input.getItemMeta();
+    
+    // If the item already has enchantments, we can't make it have a fake-glow.
+    if ( meta.hasEnchants() ) return input; 
+    // We pick a random enchantment that doesn't affect most items 
+    // and use it as our dummy-enchantment (You can change it, keep 
+    // in mind that it still affects items though )
+    meta.addEnchantment(Enchantment.PROTECTION_ENVIRONMENTAL, 1, false);
+    // We now use an item-flag to hide ALL enchantments
+    meta.AddItemFlags(ItemFlag.HIDE_ENCHANTS);
+    
+    newItem.setItemMeta(meta);
+    return newItem;
+}
+```
