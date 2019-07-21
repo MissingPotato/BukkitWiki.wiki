@@ -1,10 +1,10 @@
 ## Sounds
 
 Play sound has 4 parameters baked into it  
-* `Location` - Where the sound will be played at
-* `Sound` - What sound to play
-* `Volume` - How loud it will be range ( 0f - ?f ) Range is in blocks, so it can go really far.
-* `Pitch` - Pitch is controlled by a float value with a range of ( 0.5f - 2.0f ) 1.0f is normal  
+* `Location` - new Location( world, x, y, z)
+* `Sound` - Sound.X ( ex: Sound.SPELL_WITCH )
+* `Volume` - [0f - ?f ) Range is in blocks, so it can as far as you'd like.
+* `Pitch` - [0.5f - 2.0f] **_1.0f is normal_**  
   
 `aWorld.playSound(Locationm, Sound, Volume, Pitch);`
 
