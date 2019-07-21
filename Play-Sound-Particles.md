@@ -33,9 +33,9 @@ Spawn particle effects
 * `Particle` - **Particle.X** ( Ex: Particle.SPELL_WITCH )
 * `Location` - **new Location( world, x, y, z )**  
 * `Count` - **Integer** ( How many particles to spawn )
-* `X Offset` - **[0.0f, ?.?f] ( in blocks )
-* `Y Offset` - **[0.0f, ?.?f] ( in blocks )
-* `Z Offset` - **[0.0f, ?.?f] ( in blocks )
+* `X Offset` - **[0.0f, ?.?f]** ( in blocks )
+* `Y Offset` - **[0.0f, ?.?f]** ( in blocks )
+* `Z Offset` - **[0.0f, ?.?f]** ( in blocks )
   
 `aWorld.spawnParticle(Particle, Location, Count, XOffset, YOffset, ZOffset);`
   
