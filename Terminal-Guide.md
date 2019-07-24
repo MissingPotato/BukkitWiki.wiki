@@ -1,3 +1,5 @@
+# Windows
+
 ## How to open
 The quickest way to open a terminal is `CTRL + R` and then typing `cmd` inside, but the newer `powershell` is recommended as it adds new features and the `cmd` is becoming deprecated.
 
@@ -27,10 +29,31 @@ Now the build tools should be running and extracting.
 
 
 
+#Linux  
+  
+  
+Unlike windows, linux is way more developer-friendly and should be used in developement as it eliminates any *bloat* and outside variables, if you are one of the amazing people using linux here's how to get started using the linux terminal.
 
-
-
-
-
-
-
+## Opening it up
+Usually the hotkey is one of the following:
+* `SUPER + T`  
+* `CTRL + ALT + T`  
+But if none of those help you out, you can always press your super key and look for it. No matter the distribution you should have a terminal.  
+`Super Key` = `Windows Key` ( But we're on linux so we avoid names that reference the devil )  
+  
+  
+## Browsing  
+To navigate using your terminal you can use the same command as on windows `cd` (Change Directory), this command will move your current "working directory" to the chosen path, this can be relative(`cd ./directory`) to where you are or a complete path(`cd /home/YOURNAME/Servers/MinecraftTutorial/`).  
+  
+Unlike windows, linux is case-sensitive, so a folder called `Games` isn't the same as `games`, remember your capitalization!
+  
+Your home directory should be located under `/home/YOURNAME` or straight in `$HOME` or even better `~`  
+Your minecraft directory is located under `/home/YOURNAME/.minecraft` or `~/.minecraft`  
+  
+Your server directory can be placed anywhere, I suggest for the purposes of this tutorial running: `mkdir -p ~/Servers/MinecraftTutorial`  
+  
+Navigating to your server folder is super easy, using the command:  
+`cd ~/Servers/MinecraftTutorial` it will land you in your server's directory!  
+  
+#### Running all this in the terminal
+![](https://github.com/MissingPotato/BukkitWiki/blob/master/Terminals/First.png)
