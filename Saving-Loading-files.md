@@ -8,7 +8,7 @@ public void SavePlayerCounter(Player p, String value) {
     File EconomyDatabase = new File(folder + File.separator + "FILENAME.yml");
     YamlConfiguration yaml = new YamlConfiguration();
 
-    yaml.createSection(p.getUniqueId()); // Create a section with this player's name
+    yaml.createSection(p.getUniqueId() + ""); // Create a section with this player's name
     yaml.set(p.getUniqueId() + ".points", value); // save the points under the player's name
     
     // Actually save the thing
