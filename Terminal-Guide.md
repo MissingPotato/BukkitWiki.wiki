@@ -57,3 +57,4 @@ Navigating to your server folder is super easy, using the command:
   
 #### Running all this in the terminal
 ![](https://github.com/MissingPotato/BukkitWiki/blob/master/Terminals/First.png)
+[![Watch The Vid](https://github.com/MissingPotato/BukkitWiki/blob/master/Videos/out.gif?raw=true)](https://github.com/MissingPotato/BukkitWiki/blob/master/Videos/HowToSetupPaperOnLinux.mp4?raw=true)
