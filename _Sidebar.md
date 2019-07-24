@@ -23,7 +23,7 @@
 
  [Organising]()	
 
- [Commands]()	
+ [Commands](Commands)	
 
  [Events]()	
 
