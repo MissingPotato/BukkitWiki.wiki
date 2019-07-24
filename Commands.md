@@ -70,7 +70,33 @@ if(command.getName().equalsIgnoreCase("healthplease") && sender instanceof Playe
 
 Very similar to the last command, except we are giving health. 
 
-## Register the Command 
+### Full Result
+```java
+@Override
+
+public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
+
+//First command
+	if(command.getName().equalsIgnoreCase("die") && sender instanceof Player){
+		Player player = (Player) sender;
+		player.sendMessage(ChatColor.BLACK + "DIE");
+		player.setHealth(0);
+	}else if(command.getName().equalsIgnoreCase("die") && !(sender instanceof Player)){
+		System.out.println("You need to be a player to execute this command, dummy.");
+	}
+
+//Second command
+	if(command.getName().equalsIgnoreCase("healthplease") && sender instanceof Player){
+		Player player = (Player) sender;
+		player.sendMessage(ChatColor.DARK_PURPLE + "There u go");
+		player.setHealth(player.getHealth() + 1);
+	}else if(command.getName().equalsIgnoreCase("die") && !(sender instanceof Player)){
+		System.out.println("You need to be a player to execute this command, dummy.");
+	}
+return true;
+}
+```
+### Register the Command 
 
 Now that the code is created for the commands, they need to be registered so the plugin knows they exist and need to listen for them.
 
@@ -95,8 +121,80 @@ commands:
 		description: Get some health
 		usage: /<command>
 ```
->If you see red, that is just space, ignore it.
 Anything indented is one tab length forward. That's important to maintain. Anyhow, this is my example plugin.yml, but the commands section is important. Each command is added with a description and usage. For this to work, you can usually have *at least* the command name and description. I don't usually add the usage. After you add this, you are done! The command will be usable in game.
 ## In a Separate Class
 
-This next part shows you how to create a command executor with a separate class. This method is more common because it provides your plugin with more structure. 
+Create a new class for your command. It's recommended to be located in a commands package for structure. 
+
+
+### Setup the class
+
+Insure that the class implements CommandExecutor so that it can get the onCommand method. Add that method. You should end up with this: 
+```java
+public class God implements CommandExecutor {
+
+	@Override
+	public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
+
+
+		//code here
+
+
+	return true;
+	}
+}
+```
+
+>Return must be true or the command will be repeated back to you in the game upon execution.
+
+### Add some code
+
+This time, you don't need to check and see which command was executed because there is a whole class that represents this whole command. We do still follow the practice of checking to see if a Player ran the command. 
+
+```java
+public class God implements CommandExecutor {
+	@Override
+	public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
+		if (sender instanceof Player){
+			Player player = (Player) sender;
+			player.sendMessage("WOOSH");
+			player.setInvulnerable(true);
+		}
+	return true;
+	}
+}
+```
+
+### Register the Command
+
+A little different for this method.
+
+### In the onEnable method
+
+We need to tell the plugin where to look for the command executor when a command is run!
+```java
+@Override
+public void onEnable() {
+	// Plugin startup logic
+	System.out.println("The plugin has started UP.");
+	
+	//Register command
+	getCommand("god").setExecutor(new God());
+}
+```
+With the getCommand method, we set the command to be "listened" for and then with setExecutor, where to find the code for that command.
+### Plugin.yml
+
+Same exact thing but with a different command
+```yaml
+name: SpigotSandboxProject
+version: ${project.version}
+main: me.illuminatiproductions.spigotsandboxproject.SpigotSandboxProject
+api-version: 1.13
+description: Plugin for testing and such
+	commands:
+		god:
+		description: Become invincible
+```
+## Final Thoughts
+That's it! Commands are really simply once you master these two methods of implementing them. The more you practice, the easier it will become. I suggest using a separate class for commands, but I showed both ways in case you come across it in the wild.
