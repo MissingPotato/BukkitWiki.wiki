@@ -7,10 +7,6 @@ public boolean SaveToFile() {
     File EconomyDatabase = new File(folder + File.separator + "FILENAME.yml");
     YamlConfiguration yaml = new YamlConfiguration();
 
-    // File and folder fix
-    FixFolder(folder);
-
-
     // Save the bank accounts to file
     yaml.createSection("Accounts"); // This will create a section in your YML file
     // Sections are super cool because you can basically yml.load("section"); :)
