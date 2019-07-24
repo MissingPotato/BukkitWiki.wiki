@@ -7,7 +7,7 @@ public boolean SaveToFile() {
     File EconomyDatabase = new File(folder + File.separator + "FILENAME.yml");
     YamlConfiguration yaml = new YamlConfiguration();
 
-    // Save the bank accounts to file
+    // Save the fictional accounts to file
     yaml.createSection("Accounts"); // This will create a section in your YML file
     // Sections are super cool because you can basically yml.load("section"); :)
 
@@ -34,4 +34,32 @@ The result should look something like this:
 Accounts:
     - first : 'value'
     - second: 'second'
+```
+
+# Loading
+Loading from your files it's a little bit more complex, and a little bit more annoying. It really depends on the way you structured your stuff, right now we just want to get 2 stupid String variables. I will update the guide with saving ItemStacks and/or Locations, players.
+```java
+public Map<String, String> LoadFromFile() {
+    File folder = new File("plugins" + File.separator + "PLUGIN NAME");
+    File EconomyDatabase = new File(folder + File.separator + "FILE NAME.yml");
+    YamlConfiguration yaml = new YamlConfiguration();
+
+    // Load the file and read it.
+    try {
+        yaml.load(EconomyDatabase);
+    } catch (Exception e) {
+        e.printStackTrace();
+        return false;
+    }
+    
+    // This will return a memory section with all your values
+    MemorySection Accounts = (MemorySection) yml.get("Accounts") 
+
+    Set<String> keys = Accounts.getKeys(false); // The parameter is if it should go deep on searching for keys, but no.
+    Map<String, String> finals = new HashMap<>(); // This will store our final result
+    for ( String key : keys )
+        finals.put(key, Accounts.getString(key, Accounts.getString(key);
+    
+    return finals;
+}
 ```
