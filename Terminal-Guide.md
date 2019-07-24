@@ -1,4 +1,4 @@
-# Windows
+# **Windows**
 
 ## How to open
 The quickest way to open a terminal is `CTRL + R` and then typing `cmd` inside, but the newer `powershell` is recommended as it adds new features and the `cmd` is becoming deprecated.
@@ -29,7 +29,7 @@ Now the build tools should be running and extracting.
 
 
 
-# Linux  
+# **Linux**  
   
   
 Unlike windows, linux is way more developer-friendly and should be used in developement as it eliminates any *bloat* and outside variables, if you are one of the amazing people using linux here's how to get started using the linux terminal.
