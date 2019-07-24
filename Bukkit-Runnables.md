@@ -27,7 +27,7 @@ public void run() {
     Bukkit.broadcastMessage("The loop ran"); // This will broadcast every 5 seconds
     }
 };
-loop.runTaskTimer(Singleton.getInstance().plugin, 0L, 20*5); // This will run every 5 seconds
+loop.runTaskTimer(plugin, 0L, 20*5); // This will run every 5 seconds
 ```
   
   
@@ -39,7 +39,7 @@ Entity player = (Player) event.getEntity();
 if ( player.isDead() ) this.cancel();
 ```
 ```java
-BukkitRunnable loop = new BukkitRunnable() {
+BukkitTask loop = new BukkitRunnable() {
 	int counter = 0; // Initialize a counter outside the main run() function
 	@Override
 	public void run() {
@@ -51,5 +51,5 @@ BukkitRunnable loop = new BukkitRunnable() {
 		}
 	}
 };
-loop.runTaskTimer(Singleton.getInstance().plugin, 0L, 20); // This will run every 1 second
+loop.runTaskTimer(plugin, 0L, 20); // This will run every 1 second
 ```
