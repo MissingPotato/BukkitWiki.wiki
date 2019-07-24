@@ -1,5 +1,6 @@
 
 ## How to create a scoreboard
+### Video guide: [Scoreboards](https://www.youtube.com/watch?v=HXYlSaqpNis&list=PLfu_Bpi_zcDNEKmR82hnbv9UxQ16nUBF7&index=42)
 
 ```java
     public static Scoreboard GenerateMainScoreboard() {
