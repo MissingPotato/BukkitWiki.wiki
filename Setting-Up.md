@@ -1,5 +1,6 @@
-# How to set-up your server
-
+# How to set-up your server  
+## [Build Tools Video](https://www.youtube.com/watch?v=VzZcgnWJSEg&list=PLfu_Bpi_zcDNEKmR82hnbv9UxQ16nUBF7&index=32)    
+  
 1. Download the spigot [BuildTools](https://www.spigotmc.org/wiki/buildtools/)
 2. Place the `BuildTools.jar` file inside of a more **permanent** location
 3. There are 2 methods of running the java command, open up a terminal or use the `.bat` file  
