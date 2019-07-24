@@ -1,5 +1,7 @@
 # How to set-up your server  
 ## [How to use build-tools Video](https://www.youtube.com/watch?v=VzZcgnWJSEg&list=PLfu_Bpi_zcDNEKmR82hnbv9UxQ16nUBF7&index=32)    
+#### [You can also use any other server jar you'd like](Bukkit-CraftBukkit-or-Spigot)
+
   
 1. Download the spigot [BuildTools](https://www.spigotmc.org/wiki/buildtools/)
 2. Place the `BuildTools.jar` file inside of a more **permanent** location
