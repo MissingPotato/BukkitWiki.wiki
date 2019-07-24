@@ -28,7 +28,7 @@ return true;
 There are only three important arguments for this method. **Sender**, **command**, and **args**. Sender represents the person who ran the command and args will contain and words that were added after the command. With command we can get the actual command that was run. 
 ### Check for a specific command
 
-Now that we have the method for commands, we need to check to see what command was run before we can do anything further. If we don't check, then this code will be run if **any** code is executed.
+Now that we have the method for commands, we need to check to see what command was run before we can do anything further. If we don't check, then this code will be run if **any** code is executed. Do this: 
 ```java
 if(command.getName().equalsIgnoreCase("die") && sender instanceof Player){
     Player player = (Player) sender;
@@ -54,4 +54,49 @@ That's it! The reason we check to see if a player executed a command and not the
 
 ### Add another command
 
-Coming soon
+```java
+//Second command
+//gives player some health
+if(command.getName().equalsIgnoreCase("healthplease") && sender instanceof Player){
+
+	Player player = (Player) sender;
+	player.sendMessage(ChatColor.DARK_PURPLE + "There u go");
+	player.setHealth(player.getHealth() + 1);
+	
+}else if(command.getName().equalsIgnoreCase("die") && !(sender instanceof Player)){
+	System.out.println("You need to be a player to execute this command, dummy.");
+}
+```
+
+Very similar to the last command, except we are giving health. 
+
+## Register the Command 
+
+Now that the code is created for the commands, they need to be registered so the plugin knows they exist and need to listen for them.
+
+### Step 1: In the onEnable method
+
+You don't need to for commands that are inside the main plugin class! <3
+
+### Step 2: In the plugin.yml
+This file will be auto generated assuming you use the Minecraft plugin for IntelliJ. It uses YAML format so spacing and syntax is important. You will get the hang of it, just be careful.
+
+```yaml
+name: SpigotSandboxProject
+version: ${project.version}
+main: me.illuminatiproductions.spigotsandboxproject.SpigotSandboxProject
+api-version: 1.13
+description: Plugin for testing and such
+commands:
+	die:
+		description: Die fool.
+		usage: /<command>
+	healthplease:
+		description: Get some health
+		usage: /<command>
+```
+>If you see red, that is just space, ignore it.
+Anything indented is one tab length forward. That's important to maintain. Anyhow, this is my example plugin.yml, but the commands section is important. Each command is added with a description and usage. For this to work, you can usually have *at least* the command name and description. I don't usually add the usage. After you add this, you are done! The command will be usable in game.
+## In a Separate Class
+
+This next part shows you how to create a command executor with a separate class. This method is more common because it provides your plugin with more structure. 
