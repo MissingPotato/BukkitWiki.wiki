@@ -2,6 +2,12 @@
 This class has been created for different spatial needs ( Selecting a cube around block X for example )  
 It will be updated with time.  
   
+  
+```java
+List<Block> aroundPlayer = GetBlocksInCube(player.getLocation(), 3, 3, 3); // This will select 3 blocks in any direction from the player's position, a 6x6x6 cube.
+```
+  
+  
 ```java
 public static List<Block> GetBlocksInCube(Location middle, int _x, int _y, int _z) {
     List<Block> selectedBlocks = new ArrayList<>();
