@@ -16,7 +16,7 @@
  [Permissions](Setting-Up)	
 
 
-# Developement	
+# Development	
  [Getting Started]()	
 
  [Setup Enviroment]()	
