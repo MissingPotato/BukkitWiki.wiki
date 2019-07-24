@@ -3,7 +3,7 @@
 
  [SettingUp](Setting-Up)	
 
- [Bukkit, Spigot, Paper](Setting-Up)	
+ [Bukkit, Spigot, Paper](Bukkit-CraftBukkit-or-Spigot)	
 
  [BAT File](Creating-BAT-files)	
 
