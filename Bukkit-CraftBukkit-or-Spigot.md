@@ -10,7 +10,7 @@ Packets are the data sent/received from/to the server, they are bytes of data th
 Bukkit has taken the minecraft vanilla server file and create it's own functions, these functions have their own names and **NEVER**(or rarely) change, depending on the minecraft features. The raw minecraft server file **OFTEN IF NOT ALWAYS** changes their packet's names and function's names, this is one of the main reasons compatibilty breaks over minecraft versions.  
   
 ## CraftBukkit
-CraftBukkit is a usable bukkit version, which can be used to run a server off of **( Not recommended )**  
+CraftBukkit is a usable bukkit version, which can be used to run a server off of, but is also lacking in API and has little plugin support, as most developers use spigot. **( Not recommended )**  
   
 ## [Spigot](http://spigotmc.org)
 [Spigot](http://spigotmc.org) is CraftBukkit with a lot of optimization and balancing, it's not as resource heavy and it's waaay more optimized, people usually run this as it's what plugins are made based off of.
