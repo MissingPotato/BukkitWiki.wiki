@@ -194,7 +194,7 @@ api-version: 1.13
 description: Plugin for testing and such
 	commands:
 		god:
-			description: Become invincible
+		description: Become invincible
 ```
 ## Final Thoughts
 That's it! Commands are really simply once you master these two methods of implementing them. The more you practice, the easier it will become. I suggest using a separate class for commands, but I showed both ways in case you come across it in the wild.
