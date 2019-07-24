@@ -121,7 +121,7 @@ commands:
 		description: Get some health
 		usage: /<command>
 ```
-Anything indented is one tab length forward. That's important to maintain. Anyhow, this is my example plugin.yml, but the commands section is important. Each command is added with a description and usage. For this to work, you can usually have *at least* the command name and description. I don't usually add the usage. After you add this, you are done! The command will be usable in game.
+>Ignore the red if you see it. Anything indented is one tab length forward. That's important to maintain. Anyhow, this is my example plugin.yml, but the commands section is important. Each command is added with a description and usage. For this to work, you can usually have *at least* the command name and description. I don't usually add the usage. After you add this, you are done! The command will be usable in game.
 ## In a Separate Class
 
 Create a new class for your command. It's recommended to be located in a commands package for structure. 
