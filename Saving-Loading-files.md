@@ -1,6 +1,31 @@
 # Saving to files
 The preffered format is YML, as we have a really good bukkit API that helps us use YML files. You can always make your own file format and name it whatever and save it however you want, but serialization is sooo much easier using YML, here's some examples.
 
+#### Saving just a line to a file ( The correct way not the File way )
+```java
+public void SavePlayerCounter(Player p, String value) {
+    File folder = new File("plugins" + File.separator + "YOUR PLUGIN NAME" + File.separator );
+    File EconomyDatabase = new File(folder + File.separator + "FILENAME.yml");
+    YamlConfiguration yaml = new YamlConfiguration();
+
+    yaml.createSection(p.getUniqueId()); // Create a section with this player's name
+    yaml.set(p.getUniqueId() + ".points", value); // save the points under the player's name
+    
+    // Actually save the thing
+    try {
+        yaml.save(EconomyDatabase);
+    } catch (Exception ex ) {
+        ex.printStackTrace();
+    }
+}
+```
+Final:
+```yml
+JustKato:
+    - points: 3
+```
+
+#### saving more than just a line
 ```java
 public boolean SaveToFile() {
     File folder = new File("plugins" + File.separator + "YOUR PLUGIN NAME" + File.separator );
