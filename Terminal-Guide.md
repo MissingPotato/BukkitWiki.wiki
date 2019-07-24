@@ -29,7 +29,7 @@ Now the build tools should be running and extracting.
 
 
 
-#Linux  
+# Linux  
   
   
 Unlike windows, linux is way more developer-friendly and should be used in developement as it eliminates any *bloat* and outside variables, if you are one of the amazing people using linux here's how to get started using the linux terminal.
