@@ -37,10 +37,10 @@ Spawn particle effects
 * `Y Offset` - **[0.0f, ?.?f]** ( in blocks )
 * `Z Offset` - **[0.0f, ?.?f]** ( in blocks )
   
-`aWorld.spawnParticle(Particle, Location, Count, XOffset, YOffset, ZOffset);`
+`aWorld.spawnParticle(Particle, Location, Count, XOffset, YOffset, ZOffset, velocitySpeed);`
   
 #### Example: 
 ```java
-aWorld.spawnParticle(Particle.SPELL_WITCH, location, 20, 0.3, 0.2, 0.3);
+aWorld.spawnParticle(Particle.SPELL_WITCH, location, 20, 0.3f, 0.2f, 0.3f, 0.1f);
 ```
 
