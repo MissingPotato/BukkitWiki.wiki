@@ -20,4 +20,17 @@ public class ActionBar {
         p.spigot().sendMessage(ChatMessageType.ACTION_BAR, new TextComponent(msg));
     }
 }
+```  
+  
+# Tablist
+Here's an example of a tablist and it's result
+```java
+public static void SetupTabList(Player p) {
+    try {
+        p.setPlayerListHeader(ChatColor.YELLOW + "" + ChatColor.BOLD + "PLAY.CHUNKBYTE.COM\n ");
+        p.setPlayerListFooter(ChatColor.RED + "\n" + ChatColor.GREEN + "Players: " + ChatColor.BOLD + Bukkit.getServer().getOnlinePlayers().size() + "/" + "50");
+    } catch (Exception ex) {
+        ex.printStackTrace();
+    }
+}
 ```
