@@ -21,6 +21,9 @@ public class ActionBar {
     }
 }
 ```  
+## Result
+![](https://github.com/MissingPotato/BukkitWiki/blob/master/images/AB%7CBB%7CTL/ActionBar.png?raw=true)__
+__
   
 # Tablist
 Here's an example of a tablist and it's result
@@ -34,3 +37,5 @@ public static void SetupTabList(Player p) {
     }
 }
 ```
+## Result
+![](https://github.com/MissingPotato/BukkitWiki/blob/master/images/AB%7CBB%7CTL/Tablist%20PlayerList.png?raw=true)
