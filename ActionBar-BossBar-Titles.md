@@ -22,8 +22,8 @@ public class ActionBar {
 }
 ```  
 ## Result
-![](https://github.com/MissingPotato/BukkitWiki/blob/master/images/AB%7CBB%7CTL/ActionBar.png?raw=true)
-__
+![](https://github.com/MissingPotato/BukkitWiki/blob/master/images/AB%7CBB%7CTL/ActionBar.png?raw=true)  
+  
   
 # Tablist
 Here's an example of a tablist and it's result
