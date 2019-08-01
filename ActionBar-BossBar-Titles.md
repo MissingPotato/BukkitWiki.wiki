@@ -22,7 +22,7 @@ public class ActionBar {
 }
 ```  
 ## Result
-![](https://github.com/MissingPotato/BukkitWiki/blob/master/images/AB%7CBB%7CTL/ActionBar.png?raw=true)__
+![](https://github.com/MissingPotato/BukkitWiki/blob/master/images/AB%7CBB%7CTL/ActionBar.png?raw=true)
 __
   
 # Tablist
