@@ -40,6 +40,6 @@
 
  [Items](Item-Generation)   
 
- [ActionBar/Tablist/Bossbar](ActionBar-BossBar-Titles)__
+ [ActionBar/Tablist/Bossbar](ActionBar-BossBar-Titles)
 
   
