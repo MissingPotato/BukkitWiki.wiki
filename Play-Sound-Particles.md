@@ -4,7 +4,7 @@ Example:
   
 ```java
 Player p = Bukkit.getPlayer("JustKato");
-p.spawnParticle(Particle.SPELL_WITCH, p.getLocation(), 20, 0.3, 0.2, 0.3);
+p.spawnParticle(Particle.SPELL_WITCH, p.getLocation(), 20, 0.3, 0.2, 0.3, 0.5f);
 ```
 
   
@@ -36,6 +36,7 @@ Spawn particle effects
 * `X Offset` - **[0.0f, ?.?f]** ( in blocks )
 * `Y Offset` - **[0.0f, ?.?f]** ( in blocks )
 * `Z Offset` - **[0.0f, ?.?f]** ( in blocks )
+* `velocitySpeed` - **[0.0f, ?.?f]** ( in blocks )
   
 `aWorld.spawnParticle(Particle, Location, Count, XOffset, YOffset, ZOffset, velocitySpeed);`
   
