@@ -1,7 +1,8 @@
 # Actionbar
 Simply import this class whenever you need to send a player a message.  
-Use `Actionbar.sendToPlayer(player, "Your Message");  
-It does support symbols/colors
+Use `Actionbar.sendToPlayer(player, "Your Message");`  
+It does support symbols/colors  
+
 ```java
 import net.md_5.bungee.api.ChatMessageType;
 import net.md_5.bungee.api.chat.TextComponent;
