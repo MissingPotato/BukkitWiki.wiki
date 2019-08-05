@@ -6,6 +6,8 @@ NBT Tags are exclusive to the original minecraft files, there are no bukkit API 
 #### What does NMS stand for?  
 **N**et.**M**inecraft.**S**erver  
   
+![](https://github.com/MissingPotato/BukkitWiki/blob/master/images/nbt/image.png?raw=true)
+__
 ## Tutorial  
   
 1. Create an ItemStack  
@@ -68,5 +70,3 @@ nmsStack.setTag(compound);
 // We convert the nmsItemStack to a Bukkit ItemStack so that we can use it as usual
 item = CraftItemStack.asBukkitCopy(nmsStack); // Use this to give to yourself/others
 ```
-
-![](https://github.com/MissingPotato/BukkitWiki/blob/master/images/nbt/image.png?raw=true)
