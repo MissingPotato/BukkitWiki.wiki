@@ -68,3 +68,5 @@ nmsStack.setTag(compound);
 // We convert the nmsItemStack to a Bukkit ItemStack so that we can use it as usual
 item = CraftItemStack.asBukkitCopy(nmsStack); // Use this to give to yourself/others
 ```
+
+![](https://github.com/MissingPotato/BukkitWiki/blob/master/images/nbt/image.png?raw=true)
