@@ -40,6 +40,11 @@
 
  [Items](Item-Generation)   
 
- [ActionBar/Tablist/Bossbar](ActionBar-BossBar-Titles)
+ [ActionBar/Tablist/Bossbar](ActionBar-BossBar-Titles)   
+
+ [NBT Tags](NBT-Tags)  
+
+ [Saving/Loading YALM](Saving-Loading-files)  
+
 
   
