@@ -24,7 +24,7 @@ item.setItemMeta(meta); // DO NOT FORGET THIS
   
 3. Working with NBT Tags
 What I am going to do, is apply an attribute to the item `(as this is the most common case)`, if you wish to add your own NBTtag, you can do so `(To differenciate the item and keep track of it)`.  
-[Here's a nice list of attributes](https://minecraft.gamepedia.com/Attribute)  
+# [Official Attributes Minecraft Wiki](https://minecraft.gamepedia.com/Attribute)  
 ```java
 // This is from the minecraft library.
 net.minecraft.server.v1_14_R1.ItemStack nmsStack = CraftItemStack.asNMSCopy(item); // Create a new nmsItemStack
