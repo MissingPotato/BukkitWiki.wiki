@@ -15,6 +15,8 @@
 
  [Permissions](Setting-Up)	
 
+ [Access Player Statistics](Statistics)   
+
 
 # Development	
  [Getting Started]()	
