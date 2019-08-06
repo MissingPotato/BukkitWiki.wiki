@@ -24,7 +24,7 @@ public static ItemStack GenerateCoolSword() {
     lore.add("Some lore"); // adding a line to the lore
     meta.setLore(lore); // setting the lore
 
-    item.setMeta(meta); // Applying the new meta DO NOT FORGET!!!
+    item.setItemMeta(meta); // Applying the new meta DO NOT FORGET!!!
     return item;
 }
 ```
